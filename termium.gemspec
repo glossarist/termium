@@ -35,7 +35,7 @@ Gem::Specification.new do |spec|
   # tracks lutaml-model 0.8.5x — 2.11.x caps rubyzip < 3, which makes
   # the whole bundle unresolvable against current lutaml-model.
   spec.add_dependency "glossarist", "~> 2.14.0"
-  spec.add_dependency "lutaml-model", "~> 0.8.0"
+  spec.add_dependency "lutaml", "~> 0.12.0"
   spec.add_dependency "thor"
   spec.add_dependency "uuidtools"
 end
