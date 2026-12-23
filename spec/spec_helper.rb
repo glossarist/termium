@@ -20,8 +20,3 @@ RSpec.configure do |config|
     c.syntax = :expect
   end
 end
-
-require "lutaml/model"
-Lutaml::Model::Config.configure do |config|
-  config.xml_adapter_type = :nokogiri
-end
